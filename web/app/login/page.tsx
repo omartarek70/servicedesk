@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
+import SceneClient from '../../components/SceneClient';
 import { api, saveSession, type User } from '@/lib/api';
 
 export default function Login() {
@@ -13,6 +14,7 @@ export default function Login() {
     catch (x: any) { setErr(x.message === 'Failed to fetch' ? 'Cannot reach the API. It may be waking up, try again in a minute.' : x.message); setBusy(false); }
   }
   return (
+    <div className="login-wrap"><SceneClient kind="service" accent="#ea580c" />
     <div className="center">
       <div className="logo" style={{ color: 'var(--ink)' }}><span className="mark">SD</span> ServiceDesk</div>
       <form className="card pad stack" onSubmit={submit}>
@@ -25,6 +27,6 @@ export default function Login() {
         <div className="row">{['admin', 'dispatcher', 'tech'].map(r => <button type="button" key={r} className="btn ghost small" onClick={() => setEmail(`${r}@servicedesk.demo`)}>{r === 'tech' ? 'Technician' : r[0].toUpperCase() + r.slice(1)}</button>)}</div>
       </form>
       <Link className="small muted" href="/request">Customer? Request a service &rarr;</Link>
-    </div>
+    </div></div>
   );
 }

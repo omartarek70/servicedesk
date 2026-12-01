@@ -1,7 +1,9 @@
 import Link from 'next/link';
+import SceneClient from '../components/SceneClient';
 export default function Home() {
   return (
     <main className="hero">
+      <SceneClient kind="service" accent="#ea580c" shift />
       <div className="hero-in">
         <div className="logo"><span className="mark">SD</span> ServiceDesk</div>
         <h1>Maintenance requests, technicians and parts in one place.</h1>
