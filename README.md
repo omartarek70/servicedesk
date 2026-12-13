@@ -4,7 +4,7 @@ Maintenance and service management for AC, elevator, appliance and home-maintena
 
 **Live demo:** https://servicedesk-khaki.vercel.app
 
-> **Live demo note:** The Vercel demo uses a browser-side mock API with seeded demo data. The real ASP.NET Core backend is in this repository and runs locally; the hosted demo does not run that backend.
+> **Live demo note:** The hosted demo serves its API from a Next.js route handler inside this repo (`web/app/api/`): a JavaScript port of the endpoints below, seeded with demo data in memory. The ASP.NET Core + EF Core backend in `backend/` is the full implementation and runs locally; the hosted demo does not run that backend.
 
 **Stack:** Next.js 15 (App Router, TypeScript), ASP.NET Core 8 Web API, EF Core, PostgreSQL (SQLite for local dev), JWT auth.
 

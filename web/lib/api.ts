@@ -2,7 +2,7 @@ export const API =
   process.env.NEXT_PUBLIC_API_URL ??
   (typeof window !== 'undefined' && ['localhost', '127.0.0.1'].includes(location.hostname)
     ? 'http://127.0.0.1:5053'
-    : 'https://servicedesk-api.onrender.com');
+    : '');
 
 export type User = { id: number; email: string; fullName: string; role: 'Admin' | 'Dispatcher' | 'Technician'; technicianId?: number | null };
 
