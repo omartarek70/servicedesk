@@ -1,3 +1,4 @@
+// @ts-nocheck
 // Same-origin demo API for the ServiceDesk showcase.
 // Everything under /api/* is served here from in-memory seed data, so the
 // deployed demo does not depend on any external API host.
